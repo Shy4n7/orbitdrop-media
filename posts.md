@@ -15,3 +15,4 @@ Comment your age and I'll reply with your Mercury age.
 Facts: NASA Planetary Fact Sheet. Textures: Solar System Scope (CC BY 4.0)
 #space #planets #mercury #neptune #science #astronomy
 </details>
+| 2026-12-05 17:43 | What happens to Earth if the Moon disappears? | https://youtu.be/UpAFOMG5v5Q | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/moon_gone/moon_gone.mp4 | live |
