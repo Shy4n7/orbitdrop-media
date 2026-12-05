@@ -4,6 +4,7 @@
 |---|---|---|---|---|
 | 2026-12-04 | NASA just used Earth as a slingshot #shorts | https://www.youtube.com/watch?v=WKicMXn96x8 (publishes 2026-12-05 19:00 IST) | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/europa_clipper/europa_clipper.mp4 | scheduled |
 | 2026-12-05 | You're 25? On Mercury you're 103 #shorts | | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/age_planets/age_planets.mp4 | ready |
+| 2026-12-05 | What happens to Earth if the Moon disappears? #shorts | https://www.youtube.com/watch?v=mvu6XtHzpHU (publishes 2026-12-06 09:00 IST) | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/moon_gone/moon_gone.mp4 | scheduled |
 
 <details><summary>Instagram caption: age_planets</summary>
 
