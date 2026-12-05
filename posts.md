@@ -3,3 +3,14 @@
 | Date | Title | YouTube | Video | Status |
 |---|---|---|---|---|
 | 2026-12-04 | NASA just used Earth as a slingshot #shorts | https://www.youtube.com/watch?v=WKicMXn96x8 (publishes 2026-12-05 19:00 IST) | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/europa_clipper/europa_clipper.mp4 | scheduled |
+| 2026-12-05 | You're 25? On Mercury you're 103 #shorts | | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/age_planets/age_planets.mp4 | ready |
+
+<details><summary>Instagram caption: age_planets</summary>
+
+You're 25? On Mercury you're 103. A year is one trip around the Sun, so your age depends on the planet: 40 on Venus, 13 on Mars, 2 on Jupiter, and not even 1 on Saturn. One Neptune year lasts about 164 Earth years, so nobody alive has ever turned 1 there.
+
+Comment your age and I'll reply with your Mercury age.
+
+Facts: NASA Planetary Fact Sheet. Textures: Solar System Scope (CC BY 4.0)
+#space #planets #mercury #neptune #science #astronomy
+</details>
