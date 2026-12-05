@@ -16,4 +16,4 @@ Facts: NASA Planetary Fact Sheet. Textures: Solar System Scope (CC BY 4.0)
 #space #planets #mercury #neptune #science #astronomy
 </details>
 | 2026-12-05 17:43 | What happens to Earth if the Moon disappears? | https://youtu.be/UpAFOMG5v5Q | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/moon_gone/moon_gone.mp4 | live |
-| 2026-12-05 | If the Sun were a football, Earth is a mustard seed #shorts | https://www.youtube.com/watch?v=VxoccTKQjXc (publishes 2026-12-06 09:00 IST) | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/sun_football/sun_football.mp4 | scheduled |
+| 2026-12-05 | If the Sun were a football, Earth is a mustard seed #shorts | VxoccTKQjXc set private (old version); v3 upload failed 2026-12-06 03:41 IST, Windsor YouTube quota used up | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/sun_football/sun_football.mp4 | ready |
