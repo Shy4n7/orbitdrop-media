@@ -18,3 +18,7 @@ Facts: NASA Planetary Fact Sheet. Textures: Solar System Scope (CC BY 4.0)
 | 2026-12-05 17:43 | What happens to Earth if the Moon disappears? | https://youtu.be/UpAFOMG5v5Q | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/moon_gone/moon_gone.mp4 | live |
 | 2026-12-05 | If the Sun were a football, Earth is a mustard seed #shorts | VxoccTKQjXc set private (old version); v3 upload failed 2026-12-06 03:41 IST and 12:41 IST, Windsor YouTube quota used up | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/sun_football/sun_football.mp4 | ready |
 | 2026-12-06 19:00 | Shrink the Sun to a football | https://youtu.be/CFoDU-s3Q9c | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/sun_football/sun_football.mp4 | scheduled |
+
+## speed_now (YouTube gDfh1r4bbsI, public 2026-12-06 14:36 IST)
+- Video: https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/speed_now/speed_now.mp4
+- Caption: Sitting still? You're not. Earth spins you at up to 1,670 km/h, circles the Sun at 107,000 km/h, and the Sun carries us around the Milky Way at 828,000 km/h. Comment your city and I'll reply with your speed. Facts: NASA. Textures: Solar System Scope (CC BY 4.0).
