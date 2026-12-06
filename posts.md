@@ -22,3 +22,4 @@ Facts: NASA Planetary Fact Sheet. Textures: Solar System Scope (CC BY 4.0)
 ## speed_now (YouTube gDfh1r4bbsI, public 2026-12-06 14:36 IST)
 - Video: https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/speed_now/speed_now.mp4
 - Caption: Sitting still? You're not. Earth spins you at up to 1,670 km/h, circles the Sun at 107,000 km/h, and the Sun carries us around the Milky Way at 828,000 km/h. Comment your city and I'll reply with your speed. Facts: NASA. Textures: Solar System Scope (CC BY 4.0).
+| 2026-12-07 09:00 | The Sun moves 117x slower on Venus #shorts | https://youtu.be/6YK0qKSuWOc (publishes 2026-12-07 09:00 IST) | https://raw.githubusercontent.com/Shy4n7/orbitdrop-media/v/planet_sunrise/planet_sunrise.mp4 | scheduled |
